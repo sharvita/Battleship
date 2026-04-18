@@ -30,3 +30,16 @@
 *.exe
 *.out
 *.app
+
+# Build Folders
+Debug/
+Release/
+
+# Debug / Temp files
+*.ilk
+*.pdb
+
+# Visual Studio Files
+*.sln
+*.vcxproj
+*.vcxproj.filters
